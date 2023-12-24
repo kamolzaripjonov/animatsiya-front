@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Animatsiya Misoli</title>
+  <style>
+    .box {
+      width: 100px;
+      height: 100px;
+      background: #3498db;
+      position: relative;
+      transition: transform 1s, background 1s;
+      margin-bottom: 20px;
+    }
+    #anim:checked + .box {
+      transform: translateX(200px) rotate(360deg);
+      background: #e74c3c;
+    }
+    label {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #eee;
+      border-radius: 5px;
+      cursor: pointer;
+      user-select: none;
+      display: inline-block;
+    }
+    #anim {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="anim">
+  <div class="box"></div>
+  <label for="anim">Animatsiya</label>
+</body>
+</html>
